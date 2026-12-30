@@ -1,0 +1,11 @@
+{
+  "packs": {
+    "valentines_pack": "coming_soon",
+    "stpatricks_pack": "hidden",
+    "easter_pack": "ended",
+    "july4_pack": "hidden",
+    "halloween_pack": "live",
+    "thanksgiving_pack": "live",
+    "winter_pack": "live"
+  }
+}
